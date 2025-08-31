@@ -5,6 +5,6 @@ Inside, you’ll find both an API reference and step-by-step guides to help you 
 
 ## Getting started
 - [Installing AurieSharp](https://github.com/AurieFramework/AurieSharp/wiki/Installing-AurieSharp)
-- [Creating your first mod](https://github.com/AurieFramework/AurieSharp/wiki/Creating-your-mod)
+- [Creating your first mod](https://github.com/AurieFramework/AurieSharp/wiki/Creating-a-mod)
 - [Interacting with game objects](https://github.com/AurieFramework/AurieSharp/wiki/Interacting-with-game-objects)
 - [Defining code hooks](https://github.com/AurieFramework/AurieSharp/wiki/Defining-code-hooks)
